@@ -50,8 +50,8 @@
 | created_at	| datetime	| not null |
 | updated_at	| datetime	| not null |
 
-###fofflines
+## fofflines
 | Column Name   |   Data Type   | Details |
 | ------------- | ------------- |---------|
 | id            | integer       | not null, primary key |
-|name | string | faker names|
+|name           |  string       | faker names|

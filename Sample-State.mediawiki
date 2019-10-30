@@ -1,0 +1,107 @@
+  entities: {
+   servers: {
+      1: {
+       id: 1, 
+       admin_id: 2, 
+       title: "server1", 
+       link: "https://chatcord.gg/1zr742",
+      },
+      2: {
+       id: 2, 
+       admin_id: 3, 
+       title: "Fun Times", 
+       link: "https://chatcord.gg/2qa334",
+      },
+      3: {
+       id: 3, 
+       admin_id: 4, 
+       title: "Lets Rock!",
+       link: "https://chatcord.gg/3pt366",
+       },
+      4: {
+       id: 4, 
+       admin_id: 13, 
+       title: "Lets Rock!",
+       link: "https://chatcord.gg/4rs223",
+      }
+    },
+    channels: {
+     1: {
+       id: 1,
+       title: "The Clash",
+       server_id: 2,
+     },
+     2: {
+       id: 2, 
+       title: "Horace Silver", 
+       server_id: 2,
+     },
+     6: {
+       id: 6, 
+       title: "Nina Simone",
+       server_id: 2,
+     }
+   },
+   comments: {
+      1: {
+        id: 1, 
+        channel_id: 1, 
+        user_id: 1, 
+        username: "guest", 
+        body: "I love chatting on chatcord!",
+      },
+      2: { 
+        id: 2,  
+        channel_id: 1, 
+        user_id: 1, 
+        username: "guest", 
+        body: "chardieMacDennis Game of Games",
+      },
+      3: {
+        id: 3, 
+        channel_id: 1, 
+        user_id: 2, 
+        username: "guest1", 
+        body: "Hip hip horray!!",
+      }
+     },
+    offline: {
+      1: {
+         id: 1, 
+         name: "Ted",
+       },
+      2: {
+         id: 2, 
+         name: "Alchemist",
+       }
+      3: {
+         id: 3, 
+         name: "Frank",
+       },
+      4: {
+         id: 4, 
+         name: "Tywin",
+       },
+      5: {
+         id: 5, 
+         name: "Mankey",
+       },
+      6: {
+         id: 6, 
+         name: "Thornhill",
+       },
+      }
+    },
+    users: {
+        1: {
+        id: 1, 
+        username: "guest", 
+        email: "guest@guest.com", 
+        joined_servers: [1, 2, 3, 4, 5]
+        }
+      },
+    errors: {
+      form: { 1: "Invalid server Link"},
+      session: ["Incorrect username/password"]
+    },
+   session: { id: 1 }
